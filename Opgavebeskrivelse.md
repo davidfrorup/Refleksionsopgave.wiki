@@ -46,11 +46,14 @@ Præsentationen skal være 15-20 minutter og omfatte eksempler på opgaver eller
 Trin 3: Refleksion - Identificér manglende viden 
 Efter præsentationen, reflekter over eventuel manglende viden eller områder, hvor du føler, at du har brug  for yderligere forklaring eller træning. 
 Identificér specifikke emner eller begreber, du vil gerne forstå bedre. 
+
 Mål: 
 * Opnå en bedre forståelse af de emner, du har lært i Hovedforløb 1. 
 * Identificér eventuelle uklarheder i din viden. 
+
 Tidsramme: 
 * Du har 10 arbejdsdage til at gennemføre denne opgave. 
+
 Aflevering: 
 * Du skal aflevere din præsentation i klassen som en mundtlig præsentation. 
 
