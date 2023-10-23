@@ -53,4 +53,5 @@ Tidsramme:
 * Du har 10 arbejdsdage til at gennemføre denne opgave. 
 Aflevering: 
 * Du skal aflevere din præsentation i klassen som en mundtlig præsentation. 
+
 God arbejde lyst, og husk at spørge din underviser, hvis der er noget, du er usikker på.
