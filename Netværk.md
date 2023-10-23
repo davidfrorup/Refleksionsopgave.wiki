@@ -1,4 +1,4 @@
-Forslag til målpinde på Netværksprogrammering
+Forslag til målpinde på Netværksprogrammering:
 
 1. Lærlingen kan opsætte et netværk med forskellige servere, og kombinere disse via en website.
 
