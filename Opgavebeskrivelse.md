@@ -7,6 +7,7 @@ Opgaven er opdelt i tre trin:
 1. Dokumentation 
 2. Præsentation 
 3. Refleksion 
+
 Krav 
 1. Dokumentation 
 • … skal placeres i GitHub Wiki og skal tage udgangspunkt i en eller flere opgaver fra dit  Hovedforløb. 
@@ -31,9 +32,11 @@ Eksempel: Inden for grundlæggende og objektorienteret programmering, kan det in
 • Brugen af arrays 
 • Debugging-værktøjer 
 • Og meget andet/mere. 
+
 Trin 2: Præsentation - Del din læring 
 Forbered en kort præsentation, hvor du gennemgår de vigtigste punkter fra din opsummering du har  skrevet på GitHub Wiki.  
 Præsentationen skal være 15-20 minutter og omfatte eksempler på opgaver eller teorier, du har arbejdet  med. 
+
 Trin 3: Refleksion - Identificér manglende viden 
 Efter præsentationen, reflekter over eventuel manglende viden eller områder, hvor du føler, at du har brug  for yderligere forklaring eller træning. 
 Identificér specifikke emner eller begreber, du vil gerne forstå bedre. 
