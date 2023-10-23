@@ -48,13 +48,16 @@ Efter præsentationen, reflekter over eventuel manglende viden eller områder, h
 Identificér specifikke emner eller begreber, du vil gerne forstå bedre. 
 
 Mål: 
+
 * Opnå en bedre forståelse af de emner, du har lært i Hovedforløb 1. 
 * Identificér eventuelle uklarheder i din viden. 
 
 Tidsramme: 
+
 * Du har 10 arbejdsdage til at gennemføre denne opgave. 
 
 Aflevering: 
+
 * Du skal aflevere din præsentation i klassen som en mundtlig præsentation. 
 
 God arbejde lyst, og husk at spørge din underviser, hvis der er noget, du er usikker på.
