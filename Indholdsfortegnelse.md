@@ -9,3 +9,7 @@ Vælg fag:
 [4. Clientsideprogrammering](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Clientsideprogrammering)
 
 [5. Studieteknik](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Studieteknik)
+
+[6. Computerteknologi](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Studieteknik)
+
+[7. Databaseprogrammerin](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Databaseprogrammering)
