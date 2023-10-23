@@ -26,8 +26,10 @@ Lav en liste over de emner / målpinden, du har arbejdet med i Hovedforløb 1 in
 • databaseprogrammering,  
 • computerteknologi, 
 • Clientside-programmering,  
-• objektorienteret analyse og design (ikke et fag, men et vigtigt emne, du skal uddybe.) • netværk 
+• objektorienteret analyse og design (ikke et fag, men et vigtigt emne, du skal uddybe.) 
+• netværk 
 • studieteknik. 
+
 For hvert emne / målpinde, beskriv du de vigtigste koncepter, du har lært: 
 Eksempel: Inden for grundlæggende og objektorienteret programmering, kan det inkludere begreber, som: 
 • Værdityper 
