@@ -7,9 +7,9 @@ Opgave: Refleksion over Hovedforløb 1
 Beskrivelse: 
 Denne opgave giver dig mulighed for, at reflektere over din læring og identificere eventuelle områder, hvor  du kan forbedre din forståelse for faget, som studerende indenfor Datatekniker med specialisering i  programmering.  
 Opgaven er opdelt i tre trin:  
-1. Dokumentation 
-2. Præsentation 
-3. Refleksion 
+1. 1. Dokumentation 
+1. 2. Præsentation 
+1. 3. Refleksion 
 
 Krav 
 1. Dokumentation
