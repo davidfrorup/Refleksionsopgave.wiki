@@ -1,6 +1,6 @@
-Opgaveoplæg til Hovedforløb 1:  
-Refleksionsopgave 
-Opgave: Refleksion over Hovedforløb 1  
+### Opgaveoplæg til Hovedforløb 1:  
+## Refleksionsopgave 
+# Opgave: Refleksion over Hovedforløb 1  
 Beskrivelse: 
 Denne opgave giver dig mulighed for, at reflektere over din læring og identificere eventuelle områder, hvor  du kan forbedre din forståelse for faget, som studerende indenfor Datatekniker med specialisering i  programmering.  
 Opgaven er opdelt i tre trin:  
@@ -15,6 +15,7 @@ Krav
 • Vi ser gerne, at du bruger din GitHub Wiki til at gennemføre din præsentation, men andre  præsentationsværktøjer er også tilladt. 
 3. Refleksion  
 • Ud fra given feedback er det vigtigt, at du opdater dit materiale, så du kan drage nyttet af  det til fremtidige opgaver. 
+
 Trin 1: Dokumentation/Opsummering af læringen 
 Lav en liste over de emner / målpinden, du har arbejdet med i Hovedforløb 1 inden for følgende fag 
 • grundlæggende programmering,  
