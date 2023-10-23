@@ -7,37 +7,37 @@ Opgave: Refleksion over Hovedforløb 1
 Beskrivelse: 
 Denne opgave giver dig mulighed for, at reflektere over din læring og identificere eventuelle områder, hvor  du kan forbedre din forståelse for faget, som studerende indenfor Datatekniker med specialisering i  programmering.  
 Opgaven er opdelt i tre trin:  
-1. 1. Dokumentation 
-1. 2. Præsentation 
-1. 3. Refleksion 
+1. Dokumentation 
+2. Præsentation 
+3. Refleksion 
 
 Krav 
-1. 1. Dokumentation
-1. • … skal placeres i GitHub Wiki og skal tage udgangspunkt i en eller flere opgaver fra dit  Hovedforløb. 
-1. 2. Præsentationen 
-1. • Vi ser gerne, at du bruger din GitHub Wiki til at gennemføre din præsentation, men andre  præsentationsværktøjer er også tilladt. 
-1. 3. Refleksion  
-1. • Ud fra given feedback er det vigtigt, at du opdater dit materiale, så du kan drage nyttet af  det til fremtidige opgaver. 
+1. Dokumentation
+• … skal placeres i GitHub Wiki og skal tage udgangspunkt i en eller flere opgaver fra dit  Hovedforløb. 
+2. Præsentationen 
+• Vi ser gerne, at du bruger din GitHub Wiki til at gennemføre din præsentation, men andre  præsentationsværktøjer er også tilladt. 
+3. Refleksion  
+• Ud fra given feedback er det vigtigt, at du opdater dit materiale, så du kan drage nyttet af  det til fremtidige opgaver. 
 
 Trin 1: Dokumentation/Opsummering af læringen 
 Lav en liste over de emner / målpinden, du har arbejdet med i Hovedforløb 1 inden for følgende fag 
-• grundlæggende programmering,  
-• objektorienteret programmering,  
-• databaseprogrammering,  
-• computerteknologi, 
-• Clientside-programmering,  
-• objektorienteret analyse og design (ikke et fag, men et vigtigt emne, du skal uddybe.) 
-• netværk 
-• studieteknik. 
+* • grundlæggende programmering,  
+* • objektorienteret programmering,  
+* • databaseprogrammering,  
+* • computerteknologi, 
+* • Clientside-programmering,  
+* • objektorienteret analyse og design (ikke et fag, men et vigtigt emne, du skal uddybe.) 
+* • netværk 
+* • studieteknik. 
 
 For hvert emne / målpinde, beskriv du de vigtigste koncepter, du har lært: 
 Eksempel: Inden for grundlæggende og objektorienteret programmering, kan det inkludere begreber, som: 
-• Værdityper 
-• Reference-typer, 
-• Definitionen af et objekt 
-• Brugen af arrays 
-• Debugging-værktøjer 
-• Og meget andet/mere. 
+* • Værdityper 
+* • Reference-typer, 
+* • Definitionen af et objekt 
+* • Brugen af arrays 
+* • Debugging-værktøjer 
+* • Og meget andet/mere. 
 
 Trin 2: Præsentation - Del din læring 
 Forbered en kort præsentation, hvor du gennemgår de vigtigste punkter fra din opsummering du har  skrevet på GitHub Wiki.  
