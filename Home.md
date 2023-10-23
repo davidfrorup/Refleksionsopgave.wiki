@@ -1,1 +1,1 @@
-Welcome to the Refleksionsopgave- wiki!
+Velkommen til Refleksionsopgave- wiki'en!
