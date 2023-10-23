@@ -10,6 +10,6 @@ Vælg fag:
 
 [5. Studieteknik](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Studieteknik)
 
-[6. Computerteknologi](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Studieteknik)
+[6. Computerteknologi](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Computerteknologi)
 
 [7. Databaseprogrammerin](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Databaseprogrammering)
