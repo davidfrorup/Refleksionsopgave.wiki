@@ -13,3 +13,5 @@ Vælg fag:
 [6. Computerteknologi](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Computerteknologi)
 
 [7. Databaseprogrammerin](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Databaseprogrammering)
+
+[8. Objektorienteret analyse og design](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Objektorienteret-analyse-og-design)
