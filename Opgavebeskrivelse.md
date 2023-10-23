@@ -12,12 +12,12 @@ Opgaven er opdelt i tre trin:
 1. 3. Refleksion 
 
 Krav 
-1. Dokumentation
-• … skal placeres i GitHub Wiki og skal tage udgangspunkt i en eller flere opgaver fra dit  Hovedforløb. 
-2. Præsentationen 
-• Vi ser gerne, at du bruger din GitHub Wiki til at gennemføre din præsentation, men andre  præsentationsværktøjer er også tilladt. 
-3. Refleksion  
-• Ud fra given feedback er det vigtigt, at du opdater dit materiale, så du kan drage nyttet af  det til fremtidige opgaver. 
+1. 1. Dokumentation
+1. • … skal placeres i GitHub Wiki og skal tage udgangspunkt i en eller flere opgaver fra dit  Hovedforløb. 
+1. 2. Præsentationen 
+1. • Vi ser gerne, at du bruger din GitHub Wiki til at gennemføre din præsentation, men andre  præsentationsværktøjer er også tilladt. 
+1. 3. Refleksion  
+1. • Ud fra given feedback er det vigtigt, at du opdater dit materiale, så du kan drage nyttet af  det til fremtidige opgaver. 
 
 Trin 1: Dokumentation/Opsummering af læringen 
 Lav en liste over de emner / målpinden, du har arbejdet med i Hovedforløb 1 inden for følgende fag 
