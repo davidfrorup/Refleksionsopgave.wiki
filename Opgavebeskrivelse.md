@@ -12,7 +12,7 @@ Opgaven er opdelt i tre trin:
 3. Refleksion 
 
 Krav 
-1. Dokumentation 
+1. Dokumentation
 • … skal placeres i GitHub Wiki og skal tage udgangspunkt i en eller flere opgaver fra dit  Hovedforløb. 
 2. Præsentationen 
 • Vi ser gerne, at du bruger din GitHub Wiki til at gennemføre din præsentation, men andre  præsentationsværktøjer er også tilladt. 
