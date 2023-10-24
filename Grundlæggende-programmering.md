@@ -23,3 +23,20 @@
 11. Lærlingen kan vælge hensigtsmæssige datatyper til variable og metoder.
 
 12. Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
+>
+>
+>
+>
+>
+>
+>
+>
+## Besvarelse:
+
+1. Lærlingen kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.
+- I grundlæggende programmering gjorde vi brug af Visual Studio, hvor vi brugte C# til at udarbejde vores konsolprogrammer, samt til at teste dem og fejlfinde.
+
+2. Lærlingen kan vælge en hensigtsmæssig datatype til en opgave.
+- I C# blev vi introduceret til følgende datatyper:
+![datatyper](https://github.com/davidfrorup/Refleksionsopgave-/assets/7168923/4b81bc53-baae-45a6-bddf-3cc8c80fabbf)
+Her gjorde vi mest brug af int, double bool og string.
