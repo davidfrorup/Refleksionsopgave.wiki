@@ -42,4 +42,4 @@
 Her gjorde vi mest brug af int, double, bool og string.
 
 **3. Lærlingen kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.**
-- 
+-
