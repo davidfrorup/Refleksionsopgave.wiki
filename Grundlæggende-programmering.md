@@ -33,7 +33,7 @@
 >
 
 ## Aflevering:
-[Værksteds app](https://github.com/davidfrorup/V-rkstedsBilRegistreringsApp/tree/master/V%C3%A6rkstedsBilRegistreringsApp)
+[Værksteds app](https://github.com/davidfrorup/V-rkstedsBilRegistreringsApp)
 
 ## Besvarelse:
 
