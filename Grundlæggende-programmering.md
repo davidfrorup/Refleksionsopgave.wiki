@@ -42,10 +42,12 @@
 Her gjorde vi mest brug af int, double, bool og string.
 
 **3. Lærlingen kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.**
--
+- a
 
 **4. Lærlingen kan erklære og anvende simple metoder.**
+- a
 
 **5. Lærlingen kan diagrammere sit arbejde.**
-- 
+
+- a
 ![image](https://github.com/davidfrorup/Refleksionsopgave/assets/7168923/79a2d587-0fe0-4c59-be59-fd288952c9a5)
