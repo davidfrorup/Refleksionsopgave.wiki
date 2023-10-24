@@ -15,3 +15,8 @@
 **7. Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m.**
 
 **8. Lærlingen kan anvende Box modellen.**
+
+## Aflevering:
+[Simple hjemmesider](https://github.com/davidfrorup/Refleksionsopgave/files/13114545/DavidHTML.zip)
+
+## Besvarelse:
