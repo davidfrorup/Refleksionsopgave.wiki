@@ -3,11 +3,11 @@
 
 Vælg fag:
 
-[1. Grundlæggende programmering](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Grundl%C3%A6ggende-programmering)
+# [1. Grundlæggende programmering](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Grundl%C3%A6ggende-programmering)
 
-[2. Objektorienteret programmering](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Objektorienteret-programmering)
+## [2. Objektorienteret programmering](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Objektorienteret-programmering)
 
-[3. Netværk](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Netv%C3%A6rk)
+### [3. Netværk](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Netv%C3%A6rk)
 
 [4. Clientsideprogrammering](https://github.com/davidfrorup/Refleksionsopgave-/wiki/Clientsideprogrammering)
 
