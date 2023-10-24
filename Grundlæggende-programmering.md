@@ -37,9 +37,8 @@
 - I grundlæggende programmering gjorde vi brug af Visual Studio, hvor vi brugte C# til at udarbejde vores konsolprogrammer, samt til at teste dem og fejlfinde.
 
 **2. Lærlingen kan vælge en hensigtsmæssig datatype til en opgave.**
-- I C# blev vi introduceret til følgende datatyper:
-![datatyper](https://github.com/davidfrorup/Refleksionsopgave-/assets/7168923/4b81bc53-baae-45a6-bddf-3cc8c80fabbf)
-Her gjorde vi mest brug af int, double, bool og string.
+- I C# blev vi introduceret til datatyper som:
+String, char, bool, DateTime, int og double.
 
 **3. Lærlingen kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.**
 - a
@@ -54,5 +53,17 @@ Her gjorde vi mest brug af int, double, bool og string.
 ![image](https://github.com/davidfrorup/Refleksionsopgave/assets/7168923/79a2d587-0fe0-4c59-be59-fd288952c9a5)
 
 asas
-assa
-assa
+
+**6. Lærlingen kan benytte forskellige kontrolstrukturer.**
+
+**7. Lærlingen kan erklære og bruge variable samt konstanter.**
+
+**8. Lærlingen kan redegøre for brugen af kodekommentar.**
+
+**9. Lærlingen kan versionsstyre sit arbejde.**
+
+**10. Lærlingen kan benytte et debugging-værktøj.**
+
+**11. Lærlingen kan vælge hensigtsmæssige datatyper til variable og metoder.**
+
+**12. Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.**
