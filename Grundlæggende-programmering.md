@@ -39,7 +39,7 @@
 **2. Lærlingen kan vælge en hensigtsmæssig datatype til en opgave.**
 - I C# blev vi introduceret til følgende datatyper:
 ![datatyper](https://github.com/davidfrorup/Refleksionsopgave-/assets/7168923/4b81bc53-baae-45a6-bddf-3cc8c80fabbf)
-Her gjorde vi mest brug af int, double bool og string.
+Her gjorde vi mest brug af int, double, bool og string.
 
 **3. Lærlingen kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.**
 - 
