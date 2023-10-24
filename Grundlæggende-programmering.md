@@ -1,4 +1,4 @@
-# Målpinde for Grundlæggende programmering:
+## Målpinde for Grundlæggende programmering:
 
 1. Lærlingen kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.
 
