@@ -59,7 +59,15 @@ int[,] numbers = { {1, 4, 2}, {3, 6, 8} };
 Og hvis man så vil gøre det større, tilføjer man ekstra kommaer, altså vil en tredimensionelt array se således ud [,,] osv..
 
 **4. Lærlingen kan erklære og anvende simple metoder.**
-- a
+- En metode er en blok af kode, som kun bliver kørt, når den bliver kaldt på. Et eksempel kunne være:
+
+![image](https://github.com/davidfrorup/Refleksionsopgave/assets/7168923/084cc827-7c92-413d-baa8-498a172e2ac0)
+
+En metode defineres af, at den har følgende parameter "()" efter metodens navn.
+
+For at kalde på en metode gør man følgende:
+
+![image](https://github.com/davidfrorup/Refleksionsopgave/assets/7168923/adeb7453-cbe9-4b48-9c56-937df0a7d7b0)
 
 **5. Lærlingen kan diagrammere sit arbejde.**
 
