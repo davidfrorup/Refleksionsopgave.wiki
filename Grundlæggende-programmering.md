@@ -53,7 +53,9 @@ For at lave en todimensionel tabel, eller større, skal man gøre brug af multid
 ![image](https://github.com/davidfrorup/Refleksionsopgave/assets/7168923/439b70f0-bdc4-4951-897b-362d343211a7)
 
 Det vil altså sige, for at lave et to dimensionelt array, skal man sætte ét komma i [,] 
+
 int[,] numbers = { {1, 4, 2}, {3, 6, 8} };
+
 Og hvis man så vil gøre det større, tilføjer man ekstra kommaer, altså vil en tredimensionelt array se således ud [,,] osv..
 
 **4. Lærlingen kan erklære og anvende simple metoder.**
