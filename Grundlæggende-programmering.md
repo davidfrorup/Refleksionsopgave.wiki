@@ -71,17 +71,21 @@ For at kalde på en metode gør man følgende:
 
 **5. Lærlingen kan diagrammere sit arbejde.**
 
-- a
+- Vores første introduktion til diagrammer var at lave et flowchart af et sænke slagskibs spil og derfor lavede jeg følgende diagram:
 
 ![image](https://github.com/davidfrorup/Refleksionsopgave/assets/7168923/79a2d587-0fe0-4c59-be59-fd288952c9a5)
 
-asas
-
 **6. Lærlingen kan benytte forskellige kontrolstrukturer.**
+
+- Vi blev introduceret til forskellige kontrolstrukturer, så som if-statements og loops.
 
 **7. Lærlingen kan erklære og bruge variable samt konstanter.**
 
+- 
+
 **8. Lærlingen kan redegøre for brugen af kodekommentar.**
+
+- 
 
 **9. Lærlingen kan versionsstyre sit arbejde.**
 
