@@ -94,3 +94,27 @@ For at kalde på en metode gør man følgende:
 **11. Lærlingen kan vælge hensigtsmæssige datatyper til variable og metoder.**
 
 **12. Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.**
+
+```mermaid
+classDiagram
+      Animal <|-- Duck
+      Animal <|-- Fish
+      Animal <|-- Zebra
+      Animal : +int age
+      Animal : +String gender
+      Animal: +isMammal()
+      Animal: +mate()
+      class Duck{
+          +String beakColor
+          +swim()
+          +quack()
+      }
+      class Fish{
+          -int sizeInFeet
+          -canEat()
+      }
+      class Zebra{
+          +bool is_wild
+          +run()
+      }
+```
